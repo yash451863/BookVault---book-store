@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVault - Online Bookstore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo" aria-label="BookVault home">
+                <span class="logo-box">B</span>
+                <span class="logo-text" data-replace="BookVault">
+                    <span>BookVault</span>
+                </span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="author.html">Author</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-icons">
+                <div class="icon-item"><span class="material-icons">shopping_cart</span><span class="badge">0</span></div>
+                <div class="icon-item"><span class="material-icons">favorite_border</span><span class="badge">0</span></div>
+                <div class="icon-item user-icon"><span class="material-icons">account_circle</span></div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="book-column">
+                <div class="book-wrapper"><img src="images/New Harry Potter covers revealed.jpeg" class="book-img b1" alt="Book"></div>
+                <div class="book-wrapper"><img src="images/Avengers_ Endgame__Part Of The Journey Is The End!_.jpeg" class="book-img b2" alt="Book"></div>
+                <div class="book-wrapper overlap"><img src="images/CAPTAIN AMERICA_ THE FIRST AVENGER by Mark Brooks & DEADPOOL 2 by Just.jpeg" class="book-img b3" alt="Book"></div>
+            </div>
+
+            <div class="hero-text">
+                <div class="decor top-left">🔥</div>
+                <div class="decor top-right">✳️</div>
+                <h1>THE NEXT <br> <span class="green">CHAPTER</span> IN <span class="orange">YOUR</span> <br> READING JOURNEY</h1>
+                <div class="reader-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3532/3532308.png" width="50" alt="Reading Icon">
+                </div>
+                <p>Browse a curated collection of page-turners, slow burns, and life-changing reads crafted to match your unique taste.</p>
+            </div>
+
+            <div class="book-column">
+                <div class="book-wrapper"><img src="images/Here are the new UK Harry Potter covers you won’t….jpeg" class="book-img b4" alt="Book"></div>
+                <div class="book-wrapper"><img src="images/Here are the new UK Harry Potter covers you won’t….jpeg" class="book-img b5" alt="Book"></div>
+                <div class="book-wrapper overlap"><img src="images/Here are the new UK Harry Potter covers you won’t….jpeg" class="book-img b6" alt="Book"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="search-container">
+        <div class="search-box">
+            <div class="category">All Categories <span class="material-icons">expand_more</span></div>
+            <input type="text" placeholder="Search 1 million books by title, author or ISBN">
+            <button class="search-btn">
+                <span class="material-icons">search</span> Search
+            </button>
+        </div>
+    </div>
+
+
+    <section class="book-month">
+    <div class="container">
+        <div class="section-top">
+            <h2 class="section-title">THE #1 BOOK OF THE <br> MONTH YOU CAN'T MISS</h2>
+            <p class="section-desc">An unforgettable read that's dominating the bestseller lists and changing how we see love, loss, and everything in between.</p>
+        </div>
+
+        <div class="book-grid">
+            <div class="book-item">
+                <div class="book-card-bg">
+                    <span class="discount-badge">-$20</span>
+                    <img src="images/Avengers_ Endgame__Part Of The Journey Is The End!_.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Don't Make Me Think</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-card-bg">
+                    <span class="discount-badge">-$20</span>
+                    <img src="images/CAPTAIN AMERICA_ THE FIRST AVENGER by Mark Brooks & DEADPOOL 2 by Just.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Lost and Lassoed</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+             <div class="book-item">
+                <div class="book-card-bg">
+                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Each of Us a Desert</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+
+            <div class="book-item">
+                <div class="book-card-bg">
+                    <span class="discount-badge">-$20</span>
+                    <img src="images/Here are the new UK Harry Potter covers you won’t….jpeg" alt="Book Cover">
+                </div>
+                <div class="book-info">
+                    <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
+                    <h3>Kanslo Smart</h3>
+                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <p class="price">$24.99 <span class="old-price">$56.56</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- section - 2 -->
+<div class="container categories-section">
+        <p class="sub-header">BOOK CATEGORIES</p>
+        <h1 class="main-title">WHAT KIND OF STORY ARE YOU <br> CRAVING TODAY?</h1>
+
+        <div class="grid-container">
+            <div class="card fiction">
+                <div class="card-content">
+                    <div class="arrow-btn">↗</div>
+                    <p class="book-count">234 Books</p>
+                    <h2 class="category-name">FICTION</h2>
+                </div>
+                <img src="images/fiction.jpeg" alt="Book Cover" class="book-preview">
+            </div>
+
+           <div class="card thriller">
+    <div class="arrow-btn orange-btn">↗</div>
+    
+    <img src="images/Book-Lists-2.jpg" alt="Thriller Books" class="thriller-main-img">
+
+    <div class="thriller-content">
+        <p class="book-count">234 Books</p>
+        <h2 class="category-name">THRILLER</h2>
+    </div>
+</div>
+
+            <div class="card fantasy">
+                <div class="card-content">
+                    <div class="arrow-btn">↗</div>
+                    <p class="book-count">234 Books</p>
+                    <h2 class="category-name">FANTASY</h2>
+                </div>
+                <img src="images/fantacy.jpeg" alt="Book Cover" class="book-preview">
+            </div>
+
+            <div class="card nonfiction">
+                <div class="card-content">
+                    <div class="arrow-btn">↗</div>
+                    <p class="book-count">234 Books</p>
+                    <h2 class="category-name">NONFICTION</h2>
+                </div>
+                <img src="images/nonfiction.jpeg" alt="Book Cover" class="book-preview">
+            </div>
+
+            <div class="card romance">
+                <div class="card-content">
+                    <div class="arrow-btn">↗</div>
+                    <p class="book-count">234 Books</p>
+                    <h2 class="category-name">ROMANCE</h2>
+                </div>
+                <img src="images/romance.jpeg" alt="Book Cover" class="book-preview">
+            </div>
+        </div>
+    </div>
+
+    <!-- section -3 -->
+     <section class="deals-section">
+    <div class="deals-container">
+        <div class="deals-left">
+            <p class="category-label">BOOK CATEGORIES</p>
+            <h1 class="main-heading">DEALS OF THE WEEK</h1>
+            
+            <div class="timer-container">
+    <span class="end-in">End in</span>
+    <div class="timer-box" id="days">00</div> <span class="sep">:</span>
+    <div class="timer-box" id="hours">00</div> <span class="sep">:</span>
+    <div class="timer-box" id="minutes">00</div> <span class="sep">:</span>
+    <div class="timer-box" id="seconds">00</div>
+</div>
+
+            <p class="description">
+                An unforgettable read that's dominating the bestseller lists and changing how we see love, loss, and everything in between.
+            </p>
+
+            <div class="slider-nav">
+                <button class="nav-btn prev-btn" id="prevBtn">←</button>
+                <button class="nav-btn next-btn" id="nextBtn">→</button>
+            </div>
+        </div>
+
+        <div class="deals-right">
+            <div class="slider-wrapper" id="slider">
+                <div class="book-card">
+                    <div class="image-bg yellow-bg">
+                        <img src="images/b1.jpeg" alt="Book 1">
+                    </div>
+                    <div class="book-info">
+                        <div class="stars">★★★★☆</div>
+                        <h3>The Dragon's Whisper</h3>
+                        <p>Matthew Johnson <span class="author-tag">author</span></p>
+                        <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="image-bg yellow-bg">
+                        <div class="discount-badge">-$20</div>
+                        <img src="images/b2.jpeg" alt="Book 2">
+                    </div>
+                    <div class="book-info">
+                        <div class="stars">★★★★☆</div>
+                        <h3>Vengeance: A Debt to Collect</h3>
+                        <p>Raven J. Nightshade <span class="author-tag">author</span></p>
+                        <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="image-bg yellow-bg">
+                        <div class="discount-badge">-$20</div>
+                        <img src="images/b3.jpeg" alt="Book 2">
+                    </div>
+                    <div class="book-info">
+                        <div class="stars">★★★★☆</div>
+                        <h3>Love To Loathe You</h3>
+                        <p>Ankbookdesigns  <span class="author-tag">author</span></p>
+                        <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="image-bg red-bg">
+                        <div class="discount-badge">-$20</div>
+                        <img src="images/b4.jpeg" alt="Book 3">
+                    </div>
+                    <div class="book-info">
+                        <div class="stars">★★★★☆</div>
+                        <h3>18 Years A Lie</h3>
+                        <p>ANTOFLUTT <span class="author-tag">author</span></p>
+                        <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- section - 4 -->
+ <section class="bestsellers-section">
+    <div class="header-container">
+        <h1 class="main-heading">BEST SELLERS OF <br> THE MONTH</h1>
+        <div class="header-right">
+            <p class="sub-description">
+                These are the books everyone's reading, loving,<br> and recommending right now.
+            </p>
+            <button class="see-more-btn">See More</button>
+        </div>
+    </div>
+
+    <div class="bestsellers-container">
+        <div class="bestsellers-grid">
+            
+            <div class="book-card">
+                <div class="image-bg grey-bg">
+                    <div class="discount-badge">-$20</div>
+                    <img src="https://m.media-amazon.com/images/I/81Iz7W89l6L.jpg" alt="Alice in Neverland" class="book-cover">
+                </div>
+                <div class="book-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="book-title">Don't Make Me Think</h3>
+                    <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
+                    <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <div class="image-bg grey-bg">
+                    <img src="https://m.media-amazon.com/images/I/81A7b9+5mML.jpg" alt="Alice in Wonderland" class="book-cover">
+                </div>
+                <div class="book-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="book-title">Each of Us a Desert</h3>
+                    <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
+                    <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <div class="image-bg grey-bg">
+                    <div class="discount-badge">-$20</div>
+                    <img src="https://m.media-amazon.com/images/I/71p-jHwH89L.jpg" alt="Lost and Lassoed" class="book-cover">
+                </div>
+                <div class="book-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="book-title">Lost and Lassoed</h3>
+                    <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
+                    <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <div class="image-bg grey-bg">
+                    <div class="discount-badge">-$20</div>
+                    <img src="https://m.media-amazon.com/images/I/81Iz7W89l6L.jpg" alt="Alice in Neverland" class="book-cover">
+                </div>
+                <div class="book-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="book-title">Don't Make Me Think</h3>
+                    <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
+                    <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <div class="image-bg grey-bg">
+                    <img src="https://m.media-amazon.com/images/I/81A7b9+5mML.jpg" alt="Alice in Wonderland" class="book-cover">
+                </div>
+                <div class="book-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="book-title">Each of Us a Desert</h3>
+                    <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
+                    <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <div class="image-bg grey-bg">
+                    <div class="discount-badge">-$20</div>
+                    <img src="https://m.media-amazon.com/images/I/71p-jHwH89L.jpg" alt="Lost and Lassoed" class="book-cover">
+                </div>
+                <div class="book-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="book-title">Lost and Lassoed</h3>
+                    <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
+                    <div class="price">$24.99 <span class="old-price">$56.56</span></div>
+                </div>
+            </div>
+            
+            <div class="offer-card">
+                <div class="offer-art-composition">
+                    <div class="yellow-circle"></div>
+                    <div class="top-kite"></div>
+                    <div class="scribble scribble-orange"></div>
+                    <div class="scribble scribble-green"></div>
+                    <img src="images/b11.jpeg" alt="Featured book" class="tiny-book t1">
+                    <img src="images/b12.jpeg" alt="Main bestseller book" class="tiny-book t-main">
+                    <img src="images/b13.jpeg" alt="More bestsellers" class="tiny-book t2">
+                    <div class="accent-star accent-star-left"></div>
+                    <div class="green-star-pattern"></div>
+                </div>
+                
+                <div class="offer-text-area">
+                    <div class="offer-logo" aria-hidden="true"></div>
+                    <h2 class="offer-heading"><span class="offer-kicker">GET</span> <span class="highlight">20% OFF</span><br>BESTSELLERS</h2>
+                    <p class="offer-sub">This week only - grab the books everyone's talking about at a lower price.</p>
+                </div>
+                
+                <button class="get-offer-btn"><span>Get This Offer</span></button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- section - 5 -->
+ <section class="authors-section">
+    <div class="container">
+        <div class="header-area">
+            <p class="section-label">AUTHOR'S</p>
+            <h1 class="main-heading">MEET THE AUTHORS<br> YOU'LL LOVE</h1>
+        </div>
+
+        <div class="authors-container">
+            
+            <div class="author-item">
+                <div class="author-image-wrapper">
+                    <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                </div>
+                <div class="author-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="author-name">Emma Walker</h3>
+                    <p class="books-count">345 Books <span class="author-tag">author</span></p>
+                </div>
+            </div>
+
+            <div class="author-item">
+                <div class="author-image-wrapper">
+                    <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                </div>
+                <div class="author-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="author-name">Emma Walker</h3>
+                    <p class="books-count">345 Books <span class="author-tag">author</span></p>
+                </div>
+            </div>
+
+            <div class="author-item">
+                <div class="author-image-wrapper">
+                    <img src="https://images.pexels.com/photos/718978/pexels-photo-718978.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                </div>
+                <div class="author-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="author-name">Emma Walker</h3>
+                    <p class="books-count">345 Books <span class="author-tag">author</span></p>
+                </div>
+            </div>
+
+            <div class="author-item">
+                <div class="author-image-wrapper">
+                    <img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                </div>
+                <div class="author-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="author-name">Emma Walker</h3>
+                    <p class="books-count">345 Books <span class="author-tag">author</span></p>
+                </div>
+            </div>
+
+            <div class="author-item">
+                <div class="author-image-wrapper">
+                    <img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                </div>
+                <div class="author-info">
+                    <div class="stars">★★★★★</div>
+                    <h3 class="author-name">Emma Walker</h3>
+                    <p class="books-count">345 Books <span class="author-tag">author</span></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- section - 6 -->
+
+<section class="features-section">
+        <div class="features-container">
+            
+            <div class="feature-item">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <h3 class="feature-title">FREE STANDARD DELIVERY</h3>
+                <p class="feature-desc">These are the books everyone's reading, loving, and recommending right now.</p>
+            </div>
+
+            <div class="feature-item">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+                <h3 class="feature-title">2 MILLION BOOKS AVAILABILITY</h3>
+                <p class="feature-desc">These are the books everyone's reading, loving, and recommending right now.</p>
+            </div>
+
+            <div class="feature-item">
+                <div class="icon-wrapper">
+                    <i class="fa-solid fa-tags"></i>
+                </div>
+                <h3 class="feature-title">SPECIAL DISCOUNT</h3>
+                <p class="feature-desc">These are the books everyone's reading, loving, and recommending right now.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- footer -->
+
+    <div style="height: 100px; background: #fff;"></div>
+
+    <footer class="footer-wrapper">
+        <div class="newsletter-banner">
+            
+            <div class="banner-content">
+                <h2 class="banner-title">GET A <span class="highlight">20% DISCOUNT</span> ON YOUR FIRST ORDER!</h2>
+                <div class="input-group">
+                    <input type="email" placeholder="Enter your email">
+                    <button class="send-btn">Send</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-main">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>NEED HELP?</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Shipping FAQs</a></li>
+                        <li><a href="#">Pick up in Store</a></li>
+                        <li><a href="#">Order Status</a></li>
+                        <li><a href="#">Product Recalls</a></li>
+                        <li><a href="#">Corrections & Updates</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>ABOUT US</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Track Your Order</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Loyalty Program</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>CATEGORIES</h3>
+                    <ul>
+                        <li><a href="#">Coupons</a></li>
+                        <li><a href="#">RX Prescription</a></li>
+                        <li><a href="#">Scholarship Program</a></li>
+                        <li><a href="#">Brand Directory</a></li>
+                        <li><a href="#">E-Catalogs/Requests</a></li>
+                        <li><a href="#">Order Form</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>PAYMENT & CONTACT</h3>
+                    <p class="signup-text">Sign up for our latest news and offers:</p>
+                    <div class="payment-icons">
+                        <img src="https://img.icons8.com/color/48/000000/mastercard.png" alt="Mastercard">
+                        <img src="https://img.icons8.com/color/48/000000/apple-pay.png" alt="Apple Pay">
+                        <img src="https://img.icons8.com/color/48/000000/visa.png" alt="Visa">
+                        <img src="https://img.icons8.com/color/48/000000/amex.png" alt="Amex">
+                        <img src="https://img.icons8.com/color/48/000000/paypal.png" alt="Paypal">
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="bottom-links">
+                <a href="#">Terms of Use</a>
+                <a href="#">Copyright & Trademark</a>
+                <a href="#">Policy</a>
+                <a href="#">Sitemap</a>
+            </div>
+            <p class="copyright">© 2025 Seller. All Rights Reserved</p>
+        </div>
+    </footer>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
