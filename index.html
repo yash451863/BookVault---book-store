@@ -4,59 +4,67 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BookVault - Online Bookstore</title>
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
     <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
-<body>
-
-    <header class="header">
-        <div class="container nav-wrapper">
-            <a href="#" class="logo" aria-label="BookVault home">
-                <span class="logo-box">B</span>
-                <span class="logo-text" data-replace="BookVault">
-                    <span>BookVault</span>
-                </span>
-            </a>
-            <nav class="nav-links">
-                <a href="index.html" class="active">Home</a>
-                <a href="shop.html">Shop</a>
-                <a href="author.html">Author</a>
-                <a href="blog.html">Blog</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-            <div class="nav-icons">
-                <div class="icon-item"><span class="material-icons">shopping_cart</span><span class="badge">0</span></div>
-                <div class="icon-item"><span class="material-icons">favorite_border</span><span class="badge">0</span></div>
-                <div class="icon-item user-icon"><span class="material-icons">account_circle</span></div>
+<body class="home-page">
+    <div class="home-hero-shell">
+        <header class="header">
+            <div class="container nav-wrapper">
+                <a href="index.html" class="logo" aria-label="BookVault home">
+                    <span class="logo-emblem" aria-hidden="true">B</span>
+                    <span class="logo-lockup">
+                        <span class="logo-word">BookVault</span>
+                        <span class="logo-tag">curated stories</span>
+                    </span>
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="author.html">Author</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.php">Contact</a>
+                </nav>
+                <div class="nav-icons">
+                    <div class="icon-item"><span class="material-icons">shopping_cart</span><span class="badge">0</span></div>
+                    <div class="icon-item"><span class="material-icons">favorite_border</span><span class="badge">0</span></div>
+                    <div class="icon-item user-icon"><span class="material-icons">account_circle</span></div>
+                </div>
             </div>
-        </div>
-    </header>
+        </header>
 
     <section class="hero">
         <div class="container hero-grid">
-            <div class="book-column">
-                <div class="book-wrapper"><img src="images/New Harry Potter covers revealed.jpeg" class="book-img b1" alt="Book"></div>
-                <div class="book-wrapper"><img src="images/Avengers_ Endgame__Part Of The Journey Is The End!_.jpeg" class="book-img b2" alt="Book"></div>
-                <div class="book-wrapper overlap"><img src="images/CAPTAIN AMERICA_ THE FIRST AVENGER by Mark Brooks & DEADPOOL 2 by Just.jpeg" class="book-img b3" alt="Book"></div>
+            <div class="book-column book-column-left" aria-hidden="true">
+                <div class="book-wrapper book-left-top"><img src="images/Lost and Lassoed.jpeg" class="book-img" alt="Lost and Lassoed cover"></div>
+                <div class="book-wrapper book-left-middle"><img src="images/Each of Us a Desert.jpeg" class="book-img" alt="Each of Us a Desert cover"></div>
+                <div class="book-wrapper book-left-bottom"><img src="images/unfelt.jpeg" class="book-img" alt="Unfelt cover"></div>
             </div>
 
             <div class="hero-text">
-                <div class="decor top-left">🔥</div>
-                <div class="decor top-right">✳️</div>
-                <h1>THE NEXT <br> <span class="green">CHAPTER</span> IN <span class="orange">YOUR</span> <br> READING JOURNEY</h1>
-                <div class="reader-icon">
-                    <img src="https://cdn-icons-png.flaticon.com/512/3532/3532308.png" width="50" alt="Reading Icon">
+                <span class="hero-accent accent-flame"><i class="fa-solid fa-fire-flame-curved"></i></span>
+                <span class="hero-accent accent-star accent-star-top"><i class="fa-solid fa-star"></i></span>
+                <span class="hero-accent accent-star accent-star-bottom"><i class="fa-solid fa-star"></i></span>
+                <span class="hero-accent accent-spark"><i class="fa-solid fa-sparkles"></i></span>
+                <h1 class="hero-title">
+                    <span>THE NEXT</span>
+                    <span><span class="green">CHAPTER</span> IN <span class="orange">YOUR</span></span>
+                    <span>READING JOURNEY</span>
+                </h1>
+                <div class="reader-icon" aria-hidden="true">
+                    <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
                 </div>
                 <p>Browse a curated collection of page-turners, slow burns, and life-changing reads crafted to match your unique taste.</p>
             </div>
 
-            <div class="book-column">
-                <div class="book-wrapper"><img src="images/Here are the new UK Harry Potter covers you won’t….jpeg" class="book-img b4" alt="Book"></div>
-                <div class="book-wrapper"><img src="images/Here are the new UK Harry Potter covers you won’t….jpeg" class="book-img b5" alt="Book"></div>
-                <div class="book-wrapper overlap"><img src="images/Here are the new UK Harry Potter covers you won’t….jpeg" class="book-img b6" alt="Book"></div>
+            <div class="book-column book-column-right" aria-hidden="true">
+                <div class="book-wrapper book-right-top"><img src="images/Thinking, Fast and Slow.jpeg" class="book-img" alt="Thinking, Fast and Slow cover"></div>
+                <div class="book-wrapper book-right-middle"><img src="images/Atomic Habits.jpeg" class="book-img" alt="Atomic Habits cover"></div>
+                <div class="book-wrapper book-right-bottom"><img src="images/Don't Make Me Think.jpeg" class="book-img" alt="Don't Make Me Think cover"></div>
             </div>
         </div>
     </section>
@@ -69,6 +77,7 @@
                 <span class="material-icons">search</span> Search
             </button>
         </div>
+    </div>
     </div>
 
 
@@ -87,7 +96,7 @@
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Don't Make Me Think</h3>
+                    <h3>Avengers: Endgame</h3>
                     <p class="author">Emma Walker <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
@@ -99,56 +108,56 @@
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Each of Us a Desert</h3>
-                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <h3>	Harry Potter and the Goblet of Fire</h3>
+                    <p class="author">J.K. Rowling <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
             </div>
 
              <div class="book-item">
                 <div class="book-card-bg">
-                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                    <img src="images/Harry Potter Chamber.jpeg" alt="Book Cover">
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Each of Us a Desert</h3>
-                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <h3>Harry Potter and the Chamber of Secrets</h3>
+                    <p class="author">J.K. Rowling <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
             </div>
 
              <div class="book-item">
                 <div class="book-card-bg">
-                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                    <img src="images/harry potter azkaban.jpeg" alt="Book Cover">
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Each of Us a Desert</h3>
-                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <h3>Harry Potter and the Prisoner of Azkaban</h3>
+                    <p class="author">J.K. Rowling <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
             </div>
 
              <div class="book-item">
                 <div class="book-card-bg">
-                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                    <img src="images/harry potter order.jpeg" alt="Book Cover">
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Each of Us a Desert</h3>
-                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <h3>Harry Potter and the Order of the Phoenix</h3>
+                    <p class="author">J.K. Rowling <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
             </div>
 
              <div class="book-item">
                 <div class="book-card-bg">
-                    <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
+                    <img src="images/Harry Potter stone.jpeg" alt="Book Cover">
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Each of Us a Desert</h3>
-                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <h3>Harry Potter and the Sorcerer's Stone</h3>
+                    <p class="author">J.K. Rowling  <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
             </div>
@@ -156,12 +165,12 @@
             <div class="book-item">
                 <div class="book-card-bg">
                     <span class="discount-badge">-$20</span>
-                    <img src="images/CAPTAIN AMERICA_ THE FIRST AVENGER by Mark Brooks & DEADPOOL 2 by Just.jpeg" alt="Book Cover">
+                    <img src="images/Harry Potter Deathly.jpeg" alt="Book Cover">
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Lost and Lassoed</h3>
-                    <p class="author">Emma Walker <span class="author-tag">Author</span></p>
+                    <h3>Harry Potter and the Deathly Hallows</h3>
+                    <p class="author">J.K. Rowling <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
             </div>
@@ -196,7 +205,7 @@
                 </div>
                 <div class="book-info">
                     <div class="rating">⭐⭐⭐⭐<span>☆</span></div>
-                    <h3>Each of Us a Desert</h3>
+                    <h3>Captain America</h3>
                     <p class="author">Emma Walker <span class="author-tag">Author</span></p>
                     <p class="price">$24.99 <span class="old-price">$56.56</span></p>
                 </div>
@@ -386,7 +395,7 @@
             <div class="book-card">
                 <div class="image-bg grey-bg">
                     <div class="discount-badge">-$20</div>
-                    <img src="https://m.media-amazon.com/images/I/81Iz7W89l6L.jpg" alt="Alice in Neverland" class="book-cover">
+                    <img src="images/Don't Make Me Think.jpeg" alt="Alice in Neverland" class="book-cover">
                 </div>
                 <div class="book-info">
                     <div class="stars">★★★★★</div>
@@ -398,7 +407,7 @@
 
             <div class="book-card">
                 <div class="image-bg grey-bg">
-                    <img src="https://m.media-amazon.com/images/I/81A7b9+5mML.jpg" alt="Alice in Wonderland" class="book-cover">
+                    <img src="images/Each of Us a Desert.jpeg" alt="Alice in Wonderland" class="book-cover">
                 </div>
                 <div class="book-info">
                     <div class="stars">★★★★★</div>
@@ -411,7 +420,7 @@
             <div class="book-card">
                 <div class="image-bg grey-bg">
                     <div class="discount-badge">-$20</div>
-                    <img src="https://m.media-amazon.com/images/I/71p-jHwH89L.jpg" alt="Lost and Lassoed" class="book-cover">
+                    <img src="images/Lost and Lassoed.jpeg" alt="Lost and Lassoed" class="book-cover">
                 </div>
                 <div class="book-info">
                     <div class="stars">★★★★★</div>
@@ -424,11 +433,11 @@
             <div class="book-card">
                 <div class="image-bg grey-bg">
                     <div class="discount-badge">-$20</div>
-                    <img src="https://m.media-amazon.com/images/I/81Iz7W89l6L.jpg" alt="Alice in Neverland" class="book-cover">
+                    <img src="images/unfelt.jpeg" alt="Unfelt" class="book-cover">
                 </div>
                 <div class="book-info">
                     <div class="stars">★★★★★</div>
-                    <h3 class="book-title">Don't Make Me Think</h3>
+                    <h3 class="book-title">Unfelt</h3>
                     <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
                     <div class="price">$24.99 <span class="old-price">$56.56</span></div>
                 </div>
@@ -436,11 +445,11 @@
 
             <div class="book-card">
                 <div class="image-bg grey-bg">
-                    <img src="https://m.media-amazon.com/images/I/81A7b9+5mML.jpg" alt="Alice in Wonderland" class="book-cover">
+                    <img src="images/Thinking, Fast and Slow.jpeg" alt="Thinking, Fast and Slow" class="book-cover">
                 </div>
                 <div class="book-info">
                     <div class="stars">★★★★★</div>
-                    <h3 class="book-title">Each of Us a Desert</h3>
+                    <h3 class="book-title">Thinking Fast and Slow</h3>
                     <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
                     <div class="price">$24.99 <span class="old-price">$56.56</span></div>
                 </div>
@@ -449,11 +458,11 @@
             <div class="book-card">
                 <div class="image-bg grey-bg">
                     <div class="discount-badge">-$20</div>
-                    <img src="https://m.media-amazon.com/images/I/71p-jHwH89L.jpg" alt="Lost and Lassoed" class="book-cover">
+                    <img src="images/Atomic Habits.jpeg" alt="Atomic Habits" class="book-cover">
                 </div>
                 <div class="book-info">
                     <div class="stars">★★★★★</div>
-                    <h3 class="book-title">Lost and Lassoed</h3>
+                    <h3 class="book-title">Atomic Habits</h3>
                     <p class="book-author">Emma Walker <span class="author-tag">author</span></p>
                     <div class="price">$24.99 <span class="old-price">$56.56</span></div>
                 </div>
@@ -497,7 +506,7 @@
             
             <div class="author-item">
                 <div class="author-image-wrapper">
-                    <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                    <img src="images/aut1.jpeg" alt="Emma Walker" class="author-img">
                 </div>
                 <div class="author-info">
                     <div class="stars">★★★★★</div>
@@ -508,7 +517,7 @@
 
             <div class="author-item">
                 <div class="author-image-wrapper">
-                    <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                    <img src="images/aut2.jpeg" alt="Emma Walker" class="author-img">
                 </div>
                 <div class="author-info">
                     <div class="stars">★★★★★</div>
@@ -519,7 +528,7 @@
 
             <div class="author-item">
                 <div class="author-image-wrapper">
-                    <img src="https://images.pexels.com/photos/718978/pexels-photo-718978.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                    <img src="images/aut3.jpeg" alt="Emma Walker" class="author-img">
                 </div>
                 <div class="author-info">
                     <div class="stars">★★★★★</div>
@@ -530,7 +539,7 @@
 
             <div class="author-item">
                 <div class="author-image-wrapper">
-                    <img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                    <img src="images/aut4.jpeg" alt="Emma Walker" class="author-img">
                 </div>
                 <div class="author-info">
                     <div class="stars">★★★★★</div>
@@ -541,7 +550,7 @@
 
             <div class="author-item">
                 <div class="author-image-wrapper">
-                    <img src="https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Emma Walker" class="author-img">
+                    <img src="images/aut5.jpeg " alt="Emma Walker" class="author-img">
                 </div>
                 <div class="author-info">
                     <div class="stars">★★★★★</div>
@@ -673,6 +682,30 @@
         </div>
     </footer>
 
+    <!-- AI Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button class="chatbot-toggler" id="chatbotToggler" aria-label="Toggle AI Chat">
+            <span class="material-icons">smart_toy</span>
+        </button>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <span class="material-icons">smart_toy</span>
+                    <h3>BookVault AI</h3>
+                </div>
+                <button class="close-chat" id="closeChat">&times;</button>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="message ai-message">
+                    <p>Hi there! 👋 I'm your BookVault AI assistant. How can I help you find your next great read today?</p>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chatInput" placeholder="Ask about a book, author..." autocomplete="off">
+                <button id="sendMessage" class="send-message-btn"><span class="material-icons">send</span></button>
+            </div>
+        </div>
+    </div>
 
 <script src="js/script.js"></script>
 </body>

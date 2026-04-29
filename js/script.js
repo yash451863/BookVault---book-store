@@ -100,19 +100,66 @@ if (sortSelect) {
 // ===== CONTACT FORM FUNCTIONALITY =====
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const name = document.getElementById('name').value;
-        const email = document.getElementById('email').value;
-        const message = document.getElementById('message').value;
-        
-        if (name && email && message) {
-            alert('Thank you for your message! We will get back to you soon.');
-            contactForm.reset();
-        } else {
-            alert('Please fill in all required fields.');
+    const formStatus = document.getElementById('formStatus');
+    const statusMessages = {
+        success: {
+            className: 'is-success',
+            text: 'Thank you for your message! Your inquiry has been saved successfully.'
+        },
+        validation_error: {
+            className: 'is-error',
+            text: 'Please fill in all required fields with valid details and try again.'
+        },
+        save_error: {
+            className: 'is-error',
+            text: 'We could not save your message right now. Please try again in a moment.'
+        },
+        invalid_request: {
+            className: 'is-error',
+            text: 'Please submit the contact form to send your message.'
         }
-    });
+    };
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const status = urlParams.get('status');
+
+    if (formStatus && statusMessages[status]) {
+        formStatus.hidden = false;
+        formStatus.className = `form-status ${statusMessages[status].className}`;
+        formStatus.textContent = statusMessages[status].text;
+
+        if (window.history.replaceState) {
+            window.history.replaceState({}, document.title, window.location.pathname);
+        }
+    }
+
+    if (contactForm.dataset.serverSubmit === 'true') {
+        contactForm.addEventListener('submit', function() {
+            if (!contactForm.checkValidity()) {
+                return;
+            }
+
+            const submitBtn = contactForm.querySelector('.submit-btn');
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Sending...';
+            }
+        });
+    } else {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            if (name && email && message) {
+                alert('Thank you for your message! We will get back to you soon.');
+                contactForm.reset();
+            } else {
+                alert('Please fill in all required fields.');
+            }
+        });
+    }
 }
 
 // Newsletter subscription
@@ -165,10 +212,38 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // ===== FILTER FUNCTIONALITY =====
 const filterCheckboxes = document.querySelectorAll('.filter-group input[type="checkbox"]');
+const bookItems = document.querySelectorAll('.book-item');
+
 filterCheckboxes.forEach(checkbox => {
     checkbox.addEventListener('change', function() {
-        console.log('Filter changed: ' + this.parentElement.innerText);
-        // Filter logic here
+        const checkedCategories = Array.from(document.querySelectorAll('input[name="category"]:checked')).map(cb => cb.value);
+        const checkedPrices = Array.from(document.querySelectorAll('input[name="price"]:checked')).map(cb => cb.value);
+        const checkedRatings = Array.from(document.querySelectorAll('input[name="rating"]:checked')).map(cb => cb.value);
+        
+        bookItems.forEach(book => {
+            const bookCategory = book.getAttribute('data-category') || '';
+            const bookPrice = parseFloat(book.getAttribute('data-price') || 0);
+            const bookRating = book.getAttribute('data-rating') || '';
+
+            const bookCategoriesArray = bookCategory.split(' ');
+            
+            const categoryMatch = checkedCategories.length === 0 || checkedCategories.some(cat => bookCategoriesArray.includes(cat));
+            
+            let priceMatch = checkedPrices.length === 0;
+            if (!priceMatch) {
+                priceMatch = checkedPrices.some(range => {
+                    if (range === '0-15') return bookPrice >= 0 && bookPrice <= 15;
+                    if (range === '15-30') return bookPrice > 15 && bookPrice <= 30;
+                    if (range === '30-50') return bookPrice > 30 && bookPrice <= 50;
+                    if (range === '50+') return bookPrice > 50;
+                    return false;
+                });
+            }
+            
+            const ratingMatch = checkedRatings.length === 0 || checkedRatings.includes(bookRating);
+            
+            book.style.display = (categoryMatch && priceMatch && ratingMatch) ? 'block' : 'none';
+        });
     });
 });
 
@@ -237,17 +312,64 @@ menuItems.forEach(item => {
     }
 });
 
+// ===== HEADER SCROLL ANIMATION =====
+const header = document.querySelector('.header');
+
+if (header) {
+    let headerAnimationFrame = null;
+
+    const updateHeaderAnimation = () => {
+        const scrollY = window.scrollY || window.pageYOffset || 0;
+        const baseDistance = document.body.classList.contains('home-page') ? 110 : 36;
+        const maxScrollDistance = (header.offsetHeight * 2.6) + baseDistance;
+        const progress = Math.min(scrollY / maxScrollDistance, 1);
+
+        document.documentElement.style.setProperty('--header-scroll-progress', progress.toFixed(3));
+        header.classList.toggle('is-scrolled', scrollY > 24);
+        headerAnimationFrame = null;
+    };
+
+    const requestHeaderAnimation = () => {
+        if (headerAnimationFrame !== null) {
+            return;
+        }
+        headerAnimationFrame = window.requestAnimationFrame(updateHeaderAnimation);
+    };
+
+    window.addEventListener('scroll', requestHeaderAnimation, { passive: true });
+    window.addEventListener('resize', requestHeaderAnimation);
+    window.addEventListener('load', requestHeaderAnimation);
+
+    window.setTimeout(() => {
+        header.classList.add('scroll-animations-ready');
+        updateHeaderAnimation();
+    }, 750);
+
+    updateHeaderAnimation();
+}
+
+// ===== AUTHOR REGISTRATION MODAL =====
+const authorModal = document.getElementById('authorRegModal');
+const signupBtn = document.querySelector('.signup-btn');
+const closeModal = document.querySelector('.close-modal');
+
+if (signupBtn && authorModal) {
+    signupBtn.addEventListener('click', () => {
+        authorModal.style.display = 'block';
+    });
+}
+
 // ===== SCROLL ANIMATIONS =====
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -100px 0px'
 };
 
-const observer = new IntersectionObserver(function(entries) {
+const observer = new IntersectionObserver(function(entries, obs) {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.style.animation = 'fadeInUp 0.6s ease-out forwards';
-            observer.unobserve(entry.target);
+            obs.unobserve(entry.target);
         }
     });
 }, observerOptions);
@@ -256,4 +378,92 @@ document.querySelectorAll('.book-item, .author-card, .blog-post, .feature-item')
     observer.observe(el);
 });
 
+if (closeModal) {
+    closeModal.addEventListener('click', () => {
+        authorModal.style.display = 'none';
+    });
+}
+
+window.addEventListener('click', (e) => {
+    if (e.target === authorModal) {
+        authorModal.style.display = 'none';
+    }
+});
+
 console.log('BookVault JS loaded successfully!');
+const authorRegForm = document.getElementById('authorRegForm');
+if (authorRegForm) {
+    authorRegForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Registration submitted successfully! We will review your application.');
+        authorModal.style.display = 'none';
+        authorRegForm.reset();
+    });
+}
+
+// ===== AI CHATBOT FUNCTIONALITY =====
+const chatbotToggler = document.getElementById('chatbotToggler');
+const chatbotWindow = document.getElementById('chatbotWindow');
+const closeChat = document.getElementById('closeChat');
+const chatInput = document.getElementById('chatInput');
+const sendMessageBtn = document.getElementById('sendMessage');
+const chatBody = document.getElementById('chatBody');
+
+if (chatbotToggler && chatbotWindow) {
+    // Toggle Chat Window
+    chatbotToggler.addEventListener('click', () => {
+        chatbotWindow.classList.toggle('active');
+    });
+
+    closeChat.addEventListener('click', () => {
+        chatbotWindow.classList.remove('active');
+    });
+
+    // Add Message to DOM
+    const addMessage = (message, sender) => {
+        const messageDiv = document.createElement('div');
+        messageDiv.classList.add('message', sender === 'user' ? 'user-message' : 'ai-message');
+        messageDiv.innerHTML = `<p>${message}</p>`;
+        chatBody.appendChild(messageDiv);
+        chatBody.scrollTop = chatBody.scrollHeight; // Auto-scroll to bottom
+    };
+
+    // Basic AI logic (Mock response)
+    const handleAIResponse = (userText) => {
+        const lowerText = userText.toLowerCase();
+        let response = "I'm sorry, I didn't quite catch that. Could you ask about a specific book, genre, or author?";
+        
+        if (lowerText.includes('hello') || lowerText.includes('hi') || lowerText.includes('hey')) {
+            response = "Hello! Welcome to BookVault! How can I assist you with your reading goals today?";
+        } else if (lowerText.includes('recommend') || lowerText.includes('book') || lowerText.includes('read')) {
+            response = "I highly recommend 'Atomic Habits' by James Clear if you're into self-help, or 'The Midnight Library' for a great fiction read!";
+        } else if (lowerText.includes('author') || lowerText.includes('writer')) {
+            response = "We have many great authors! Are you looking for J.K. Rowling, Matt Haig, Stephen King, or someone else?";
+        } else if (lowerText.includes('price') || lowerText.includes('cost') || lowerText.includes('discount')) {
+            response = "Our books typically range from $10 to $30. Be sure to check out our 'Deals of the Week' on the home page for special discounts!";
+        }
+
+        // Simulate typing delay
+        setTimeout(() => {
+            addMessage(response, 'ai');
+        }, 800); 
+    };
+
+    // Handle sending message
+    const handleSendMessage = () => {
+        const text = chatInput.value.trim();
+        if (text === '') return;
+
+        addMessage(text, 'user');
+        chatInput.value = '';
+        
+        handleAIResponse(text);
+    };
+
+    sendMessageBtn.addEventListener('click', handleSendMessage);
+    chatInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+            handleSendMessage();
+        }
+    });
+}

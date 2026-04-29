@@ -98,7 +98,9 @@
                 </div>
 
                 <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
+                    <div class="form-status" id="formStatus" hidden aria-live="polite"></div>
+
+                    <form class="contact-form" id="contactForm" action="contact_submit.php" method="post" data-server-submit="true" accept-charset="UTF-8">
                         <div class="form-group">
                             <label for="name">Full Name *</label>
                             <input type="text" id="name" name="name" required>
@@ -139,6 +141,21 @@
 
                         <button type="submit" class="submit-btn">Send Message</button>
                     </form>
+
+                    <div class="contact-map" aria-labelledby="mapTitle">
+                        <div class="map-header">
+                            <h3 id="mapTitle">Visit Our Store</h3>
+                            <p>Plan your visit and find BookVault quickly with the map below.</p>
+                        </div>
+                        <div class="map-frame">
+                            <iframe
+                                title="BookVault location on map"
+                                src="https://www.google.com/maps?q=123+Book+Street,+New+York,+NY+10001&z=15&output=embed"
+                                loading="lazy"
+                                allowfullscreen
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>

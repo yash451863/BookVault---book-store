@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shop - BookVault</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
@@ -24,7 +25,7 @@
                 <a href="shop.html" class="active">Shop</a>
                 <a href="author.html">Author</a>
                 <a href="blog.html">Blog</a>
-                <a href="contact.html">Contact</a>
+                <a href="contact.php">Contact</a>
             </nav>
             <div class="nav-icons">
                 <div class="icon-item"><span class="material-icons">shopping_cart</span><span class="badge">0</span></div>
@@ -45,27 +46,29 @@
         <div class="container">
             <div class="shop-layout">
                 <aside class="filters">
-                    <h3>Filters</h3>
+                    <h3>Filters</h3>    
                     <div class="filter-group">
                         <h4>Category</h4>
-                        <label><input type="checkbox"> Fiction</label>
-                        <label><input type="checkbox"> Non-Fiction</label>
-                        <label><input type="checkbox"> Mystery</label>
-                        <label><input type="checkbox"> Romance</label>
-                        <label><input type="checkbox"> Science Fiction</label>
+                        <label><input type="checkbox" name="category" value="fiction"> Fiction</label>
+                        <label><input type="checkbox" name="category" value="non-fiction"> Non-Fiction</label>
+                        <label><input type="checkbox" name="category" value="technology"> Technology</label>
+                        <label><input type="checkbox" name="category" value="confidence"> Confidence</label>
+                        <label><input type="checkbox" name="category" value="mystery"> Mystery</label>
+                        <label><input type="checkbox" name="category" value="romance"> Romance</label>
+                        <label><input type="checkbox" name="category" value="science-fiction"> Science Fiction</label>
                     </div>
                     <div class="filter-group">
                         <h4>Price Range</h4>
-                        <label><input type="checkbox"> $0 - $15</label>
-                        <label><input type="checkbox"> $15 - $30</label>
-                        <label><input type="checkbox"> $30 - $50</label>
-                        <label><input type="checkbox"> $50+</label>
+                        <label><input type="checkbox" name="price" value="0-15"> $0 - $15</label>
+                        <label><input type="checkbox" name="price" value="15-30"> $15 - $30</label>
+                        <label><input type="checkbox" name="price" value="30-50"> $30 - $50</label>
+                        <label><input type="checkbox" name="price" value="50+"> $50+</label>
                     </div>
                     <div class="filter-group">
                         <h4>Rating</h4>
-                        <label><input type="checkbox"> ⭐⭐⭐⭐⭐</label>
-                        <label><input type="checkbox"> ⭐⭐⭐⭐</label>
-                        <label><input type="checkbox"> ⭐⭐⭐</label>
+                        <label><input type="checkbox" name="rating" value="5"> ⭐⭐⭐⭐⭐</label>
+                        <label><input type="checkbox" name="rating" value="4"> ⭐⭐⭐⭐</label>
+                        <label><input type="checkbox" name="rating" value="3"> ⭐⭐⭐</label>
                     </div>
                 </aside>
 
@@ -82,7 +85,7 @@
                     </div>
 
                     <div class="book-grid">
-                        <div class="book-item">
+                        <div class="book-item" data-category="fiction" data-price="16.99" data-rating="4">
                             <div class="book-card-bg">
                                 <span class="discount-badge">-$15</span>
                                 <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
@@ -96,7 +99,7 @@
                             </div>
                         </div>
 
-                        <div class="book-item">
+                        <div class="book-item" data-category="non-fiction confidence" data-price="18.99" data-rating="5">
                             <div class="book-card-bg">
                                 <img src="images/Avengers_ Endgame__Part Of The Journey Is The End!_.jpeg" alt="Book Cover">
                             </div>
@@ -109,7 +112,7 @@
                             </div>
                         </div>
 
-                        <div class="book-item">
+                        <div class="book-item" data-category="non-fiction" data-price="14.99" data-rating="4">
                             <div class="book-card-bg">
                                 <span class="discount-badge">-$10</span>
                                 <img src="images/CAPTAIN AMERICA_ THE FIRST AVENGER by Mark Brooks & DEADPOOL 2 by Just.jpeg" alt="Book Cover">
@@ -123,9 +126,9 @@
                             </div>
                         </div>
 
-                        <div class="book-item">
+                        <div class="book-item" data-category="fiction romance" data-price="20.99" data-rating="5">
                             <div class="book-card-bg">
-                                <img src="images/Here are the new UK Harry Potter covers you won't….jpeg" alt="Book Cover">
+                                <img src="images/Atomic Habits.jpeg" alt="Book Cover">
                             </div>
                             <div class="book-info">
                                 <div class="rating">⭐⭐⭐⭐⭐</div>
@@ -136,7 +139,7 @@
                             </div>
                         </div>
 
-                        <div class="book-item">
+                        <div class="book-item" data-category="fiction mystery" data-price="15.99" data-rating="4">
                             <div class="book-card-bg">
                                 <span class="discount-badge">-$12</span>
                                 <img src="images/New Harry Potter covers revealed.jpeg" alt="Book Cover">
@@ -150,7 +153,7 @@
                             </div>
                         </div>
 
-                        <div class="book-item">
+                        <div class="book-item" data-category="romance" data-price="14.99" data-rating="5">
                             <div class="book-card-bg">
                                 <img src="images/Avengers_ Endgame__Part Of The Journey Is The End!_.jpeg" alt="Book Cover">
                             </div>

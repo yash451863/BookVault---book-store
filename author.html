@@ -1,229 +1,460 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Authors - BookVault</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-</head>
-<body>
-    <header class="header">
-        <div class="container nav-wrapper">
-            <a href="index.html" class="logo" aria-label="BookVault home">
-                <span class="logo-box">B</span>
-                <span class="logo-text" data-replace="BookVault">
-                    <span>BookVault</span>
-                </span>
-            </a>
-            <nav class="nav-links">
-                <a href="index.html">Home</a>
-                <a href="shop.html">Shop</a>
-                <a href="author.html" class="active">Author</a>
-                <a href="blog.html">Blog</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-            <div class="nav-icons">
-                <div class="icon-item"><span class="material-icons">shopping_cart</span><span class="badge">0</span></div>
-                <div class="icon-item"><span class="material-icons">favorite_border</span><span class="badge">0</span></div>
-                <div class="icon-item user-icon"><span class="material-icons">account_circle</span></div>
-            </div>
-        </div>
-    </header>
-
-    <section class="author-hero">
-        <div class="container">
-            <h1>Featured Authors</h1>
-            <p>Meet the brilliant minds behind your favorite stories</p>
-        </div>
-    </section>
-
-    <section class="authors-section">
-        <div class="container">
-            <div class="authors-grid">
-                <div class="author-card">
-                    <div class="author-image">
-                        <img src="https://via.placeholder.com/200" alt="Author">
-                    </div>
-                    <div class="author-details">
-                        <h3>Matt Haig</h3>
-                        <p class="author-genre">Fiction, Fantasy</p>
-                        <p class="author-bio">Award-winning author known for his imaginative storytelling and philosophical insights into life and existence.</p>
-                        <div class="author-stats">
-                            <div class="stat">
-                                <span class="stat-number">12M+</span>
-                                <span class="stat-label">Books Sold</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">28</span>
-                                <span class="stat-label">Books Published</span>
-                            </div>
-                        </div>
-                        <button class="view-books-btn">View Books</button>
-                    </div>
-                </div>
-
-                <div class="author-card">
-                    <div class="author-image">
-                        <img src="https://via.placeholder.com/200" alt="Author">
-                    </div>
-                    <div class="author-details">
-                        <h3>James Clear</h3>
-                        <p class="author-genre">Self-Help, Business</p>
-                        <p class="author-bio">Bestselling author dedicated to helping people build good habits and achieve their goals through practical advice.</p>
-                        <div class="author-stats">
-                            <div class="stat">
-                                <span class="stat-number">15M+</span>
-                                <span class="stat-label">Books Sold</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">8</span>
-                                <span class="stat-label">Books Published</span>
-                            </div>
-                        </div>
-                        <button class="view-books-btn">View Books</button>
-                    </div>
-                </div>
-
-                <div class="author-card">
-                    <div class="author-image">
-                        <img src="https://via.placeholder.com/200" alt="Author">
-                    </div>
-                    <div class="author-details">
-                        <h3>Tara Westover</h3>
-                        <p class="author-genre">Memoir, Biography</p>
-                        <p class="author-bio">Author of the acclaimed memoir "Educated", sharing her remarkable journey of transformation and self-discovery.</p>
-                        <div class="author-stats">
-                            <div class="stat">
-                                <span class="stat-number">8M+</span>
-                                <span class="stat-label">Books Sold</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">4</span>
-                                <span class="stat-label">Books Published</span>
-                            </div>
-                        </div>
-                        <button class="view-books-btn">View Books</button>
-                    </div>
-                </div>
-
-                <div class="author-card">
-                    <div class="author-image">
-                        <img src="https://via.placeholder.com/200" alt="Author">
-                    </div>
-                    <div class="author-details">
-                        <h3>Taylor Jenkins Reid</h3>
-                        <p class="author-genre">Fiction, Historical</p>
-                        <p class="author-bio">Master of storytelling, weaving rich narratives that span decades and capture the human experience beautifully.</p>
-                        <div class="author-stats">
-                            <div class="stat">
-                                <span class="stat-number">5M+</span>
-                                <span class="stat-label">Books Sold</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">12</span>
-                                <span class="stat-label">Books Published</span>
-                            </div>
-                        </div>
-                        <button class="view-books-btn">View Books</button>
-                    </div>
-                </div>
-
-                <div class="author-card">
-                    <div class="author-image">
-                        <img src="https://via.placeholder.com/200" alt="Author">
-                    </div>
-                    <div class="author-details">
-                        <h3>Delia Owens</h3>
-                        <p class="author-genre">Fiction, Mystery</p>
-                        <p class="author-bio">Celebrated author bringing mystery and intrigue through compelling narratives set in beautiful natural settings.</p>
-                        <div class="author-stats">
-                            <div class="stat">
-                                <span class="stat-number">10M+</span>
-                                <span class="stat-label">Books Sold</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">16</span>
-                                <span class="stat-label">Books Published</span>
-                            </div>
-                        </div>
-                        <button class="view-books-btn">View Books</button>
-                    </div>
-                </div>
-
-                <div class="author-card">
-                    <div class="author-image">
-                        <img src="https://via.placeholder.com/200" alt="Author">
-                    </div>
-                    <div class="author-details">
-                        <h3>Colleen Hoover</h3>
-                        <p class="author-genre">Romance, Drama</p>
-                        <p class="author-bio">Phenomenally successful author known for emotionally charged stories that resonate deeply with millions of readers worldwide.</p>
-                        <div class="author-stats">
-                            <div class="stat">
-                                <span class="stat-number">25M+</span>
-                                <span class="stat-label">Books Sold</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-number">35</span>
-                                <span class="stat-label">Books Published</span>
-                            </div>
-                        </div>
-                        <button class="view-books-btn">View Books</button>
-                    </div>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Authors - BookVault</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    </head>
+    <body>
+        <header class="header">
+            <div class="container nav-wrapper">
+                <a href="index.html" class="logo" aria-label="BookVault home">
+                    <span class="logo-box">B</span>
+                    <span class="logo-text" data-replace="BookVault">
+                        <span>BookVault</span>
+                    </span>
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="author.html" class="active">Author</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.php">Contact</a>
+                </nav>
+                <div class="nav-icons">
+                    <div class="icon-item"><span class="material-icons">shopping_cart</span><span class="badge">0</span></div>
+                    <div class="icon-item"><span class="material-icons">favorite_border</span><span class="badge">0</span></div>
+                    <div class="icon-item user-icon"><span class="material-icons">account_circle</span></div>
                 </div>
             </div>
-        </div>
-    </section>
+        </header>
 
-    <section class="author-signup">
-        <div class="container">
-            <h2>Become an Author</h2>
-            <p>Share your stories with millions of readers around the world</p>
-            <button class="signup-btn">Register as Author</button>
-        </div>
-    </section>
+        <section class="author-hero">
+            <div class="container">
+                <h1>Featured Authors</h1>
+                <p>Meet the brilliant minds behind your favorite stories</p>
+            </div>
+        </section>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>About BookVault</h3>
-                    <p>Your ultimate destination for books and stories that inspire, entertain, and transform.</p>
-                </div>
-                <div class="footer-section">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="shop.html">Shop</a></li>
-                        <li><a href="author.html">Authors</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Follow Us</h3>
-                    <div class="social-icons">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <section class="authors-section">
+            <div class="container">
+                <div class="authors-grid">
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Matt Haig.jpeg" alt="Matt Haig">
+                        </div>
+                        <div class="author-details">
+                            <h3>Matt Haig</h3>
+                            <p class="author-genre">Fiction, Fantasy</p>
+                            <p class="author-bio">Award-winning author known for his imaginative storytelling and philosophical insights into life and existence.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">12M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">28</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/James Clear.jpeg" alt="James Clear">
+                        </div>
+                        <div class="author-details">
+                            <h3>James Clear</h3>
+                            <p class="author-genre">Self-Help, Business</p>
+                            <p class="author-bio">Bestselling author dedicated to helping people build good habits and achieve their goals through practical advice.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">15M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">8</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Tara Westover.jpeg" alt="Tara Westover">
+                        </div>
+                        <div class="author-details">
+                            <h3>Tara Westover</h3>
+                            <p class="author-genre">Memoir, Biography</p>
+                            <p class="author-bio">Author of the acclaimed memoir "Educated", sharing her remarkable journey of transformation and self-discovery.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">8M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">4</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Taylor Jenkins Reid.jpeg" alt="Taylor Jenkins Reid">
+                        </div>
+                        <div class="author-details">
+                            <h3>Taylor Jenkins Reid</h3>
+                            <p class="author-genre">Fiction, Historical</p>
+                            <p class="author-bio">Master of storytelling, weaving rich narratives that span decades and capture the human experience beautifully.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">5M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">12</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Delia Owens.jpeg" alt="Delia Owens">
+                        </div>
+                        <div class="author-details">
+                            <h3>Delia Owens</h3>
+                            <p class="author-genre">Fiction, Mystery</p>
+                            <p class="author-bio">Celebrated author bringing mystery and intrigue through compelling narratives set in beautiful natural settings.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">10M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">16</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/J.K. Rowling.jpeg" alt="J.K. Rowling">
+                        </div>
+                        <div class="author-details">
+                            <h3>J.K. Rowling</h3>
+                            <p class="author-genre">Fantasy, Young Adult</p>
+                            <p class="author-bio">British author best known for creating the globally beloved Harry Potter series, enchanting readers of all ages.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">600M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">20</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/George R.R. Martin.jpeg" alt="George R.R. Martin">
+                        </div>
+                        <div class="author-details">
+                            <h3>George R.R. Martin</h3>
+                            <p class="author-genre">Epic Fantasy, Sci-Fi</p>
+                            <p class="author-bio">Renowned novelist best known for his acclaimed epic fantasy series, A Song of Ice and Fire.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">90M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">30</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Stephen King.jpeg" alt="Stephen King">
+                        </div>
+                        <div class="author-details">
+                            <h3>Stephen King</h3>
+                            <p class="author-genre">Horror, Supernatural</p>
+                            <p class="author-bio">The legendary "King of Horror" has captivated readers for decades with his prolific and deeply suspenseful novels.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">400M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">65</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Colleen Hoover.jpeg" alt="Colleen Hoover">
+                        </div>
+                        <div class="author-details">
+                            <h3>Colleen Hoover</h3>
+                            <p class="author-genre">Romance, Drama</p>
+                            <p class="author-bio">Phenomenally successful author known for emotionally charged stories that resonate deeply with millions of readers worldwide.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">25M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">35</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Chetan Bhagat.jpeg" alt="Chetan Bhagat">
+                        </div>
+                        <div class="author-details">
+                            <h3>Chetan Bhagat</h3>
+                            <p class="author-genre">Romance, Fiction</p>
+                            <p class="author-bio">Bestselling Indian author known for relatable youth-centric novels that have inspired multiple Bollywood blockbusters.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">7M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">10</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Amish Tripathi.jpeg" alt="Amish Tripathi">
+                        </div>
+                        <div class="author-details">
+                            <h3>Amish Tripathi</h3>
+                            <p class="author-genre">Mythological Fiction</p>
+                            <p class="author-bio">Celebrated for the Shiva Trilogy, Amish brilliantly blends Indian mythology with fast-paced, modern storytelling.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">6M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">10</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Sudha Murty.jpeg" alt="Sudha Murty">
+                        </div>
+                        <div class="author-details">
+                            <h3>Sudha Murty</h3>
+                            <p class="author-genre">Fiction, Children's</p>
+                            <p class="author-bio">Philanthropist and prolific writer, beloved for her heartwarming, moral-driven stories deeply rooted in Indian culture.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">3M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">30+</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/R.K. Narayan.jpeg" alt="R.K. Narayan">
+                        </div>
+                        <div class="author-details">
+                            <h3>R.K. Narayan</h3>
+                            <p class="author-genre">Literary Fiction</p>
+                            <p class="author-bio">Legendary creator of the fictional town of Malgudi, capturing the essence and simplicity of ordinary Indian life.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">5M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">34</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Jhumpa Lahiri.jpeg" alt="Jhumpa Lahiri">
+                        </div>
+                        <div class="author-details">
+                            <h3>Jhumpa Lahiri</h3>
+                            <p class="author-genre">Contemporary Fiction</p>
+                            <p class="author-bio">Pulitzer Prize-winning author whose elegant prose masterfully explores the Indian-American immigrant experience.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">4M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">8</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
+                    </div>
+
+                    <div class="author-card">
+                        <div class="author-image">
+                            <img src="images/authors/Ruskin Bond.jpeg" alt="Ruskin Bond">
+                        </div>
+                        <div class="author-details">
+                            <h3>Ruskin Bond</h3>
+                            <p class="author-genre">Fiction, Children's</p>
+                            <p class="author-bio">Iconic Indian author celebrated for his charming, nature-filled tales set in the serene Himalayan foothills.</p>
+                            <div class="author-stats">
+                                <div class="stat">
+                                    <span class="stat-number">5M+</span>
+                                    <span class="stat-label">Books Sold</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">100+</span>
+                                    <span class="stat-label">Books Published</span>
+                                </div>
+                            </div>
+                            <button class="view-books-btn">View Books</button>
+                        </div>
                     </div>
                 </div>
-                <div class="footer-section">
-                    <h3>Contact Info</h3>
-                    <p>Email: info@bookvault.com</p>
-                    <p>Phone: +1 (800) 123-4567</p>
+            </div>
+        </section>
+
+        <section class="author-signup">
+            <div class="container">
+                <h2>Become an Author</h2>
+                <p>Share your stories with millions of readers around the world</p>
+                <button class="signup-btn">Register as Author</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>About BookVault</h3>
+                        <p>Your ultimate destination for books and stories that inspire, entertain, and transform.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="author.html">Authors</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Contact Info</h3>
+                        <p>Email: info@bookvault.com</p>
+                        <p>Phone: +1 (800) 123-4567</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 BookVault. All rights reserved.</p>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 BookVault. All rights reserved.</p>
+        </footer>
+
+        <!-- Author Registration Modal -->
+        <div id="authorRegModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h2>Register as an Author</h2>
+                <form id="authorRegForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="authorName">Full Name</label>
+                        <input type="text" id="authorName" name="authorName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="authorCity">City</label>
+                        <input type="text" id="authorCity" name="authorCity" placeholder="Enter your city" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="authorPhoto">Profile Photo</label>
+                        <input type="file" id="authorPhoto" name="authorPhoto" accept="image/*" required style="padding: 9px;">
+                    </div>
+                    <div class="form-group">
+                        <label for="authorBooks">Published Books (comma separated)</label>
+                        <input type="text" id="authorBooks" name="authorBooks" placeholder="E.g., Book 1, Book 2" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="authorBio">About Yourself</label>
+                        <textarea id="authorBio" name="authorBio" rows="4" placeholder="Write a few lines about yourself..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Registration</button>
+                </form>
             </div>
         </div>
-    </footer>
 
-    <script src="js/script.js"></script>
-</body>
-</html>
+        <script src="js/script.js"></script>
+    </body>
+    </html>
